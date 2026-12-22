@@ -85,6 +85,8 @@ npm install
 npm test
 ```
 
+Want someone to make your Next.js app faster? [Hire me on Upwork](https://www.upwork.com/freelancers/~01bb8851350d60c242).
+
 ## Licence
 
 MIT © [Wajahat Baig](https://github.com/waji200)
