@@ -1,0 +1,5 @@
+import { cookies } from 'next/headers'
+export default async function Page() {
+  const theme = (await cookies()).get('theme')?.value
+  return <p>{theme}</p>
+}

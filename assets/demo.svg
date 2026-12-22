@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="824" height="580" viewBox="0 0 824 580" role="img" aria-label="acme-shop">
+<style>text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;fill:#d7dce5;white-space:pre}.b{font-weight:700;fill:#fff}.d{fill:#8b93a5}.l{opacity:0;animation:i .25s ease-out forwards}@keyframes i{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}.k{animation:b 1s steps(1) 3}@keyframes b{50%{opacity:0}}.t{animation:w 1.60s steps(30) .3s both}@keyframes w{from{width:0}}@media(prefers-reduced-motion:reduce){.l,.t,.k{animation:none;opacity:1}}</style>
+<rect x=".5" y=".5" width="823" height="579" rx="12" fill="#11141b" stroke="#2a2f3a"/><path d="M.5 38.5h823" stroke="#232833"/>
+<circle cx="22" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="40" cy="20" r="5.5" fill="#3a404d"/>
+<circle cx="58" cy="20" r="5.5" fill="#3a404d"/>
+<text x="412.0" y="25" text-anchor="middle" class="d" style="font-size:12.5px">acme-shop</text>
+<clipPath id="c"><rect class="t" x="40.86" y="50" width="257" height="22"/></clipPath>
+<text x="24" y="66" fill="#7ee2a8" style="fill:#7ee2a8">$</text><text x="40.86" y="66" class="b" clip-path="url(#c)" textLength="252.9">npx github:waji200/why-dynamic</text>
+<g class="l" style="animation-delay:2.25s">
+<text x="40.9" y="97" textLength="75.9" class="b">acme-shop</text>
+<text x="125.2" y="97" textLength="295.1" class="d">· Next.js 16.5.0 · read from source</text>
+</g>
+<g class="l" style="animation-delay:2.30s">
+<text x="40.9" y="139" textLength="101.2" class="b">5 of 5 pages</text>
+<text x="150.4" y="139" textLength="252.9">are rendered on every request.</text>
+</g>
+<g class="l" style="animation-delay:2.35s">
+<text x="40.9" y="181" textLength="8.4" class="d">1</text>
+<text x="66.2" y="181" textLength="75.9" class="b">cookies()</text>
+<text x="158.9" y="181" textLength="134.9" style="fill:#82cfff">app/layout.jsx:5</text>
+</g>
+<g class="l" style="animation-delay:2.40s">
+<text x="66.2" y="202" textLength="185.5" class="d">through lib/theme.js:4</text>
+</g>
+<g class="l" style="animation-delay:2.45s">
+<text x="66.2" y="223" textLength="59.0" style="fill:#ffd479">5 pages</text>
+<text x="133.6" y="223" textLength="8.4">/</text>
+<text x="158.9" y="223" textLength="50.6">/about</text>
+<text x="226.3" y="223" textLength="67.4">/pricing</text>
+<text x="310.6" y="223" textLength="75.9">/products</text>
+<text x="403.3" y="223" textLength="134.9">/products/[slug]</text>
+</g>
+<g class="l" style="animation-delay:2.50s">
+<text x="66.2" y="244" textLength="8.4" style="fill:#7ee2a8">→</text>
+<text x="83.0" y="244" textLength="295.1">Fix this and 3 pages become static.</text>
+</g>
+<g class="l" style="animation-delay:2.55s">
+<text x="66.2" y="265" textLength="674.4" class="d">Fine if everything below this layout is private. If not, read the cookie only in</text>
+</g>
+<g class="l" style="animation-delay:2.60s">
+<text x="66.2" y="286" textLength="556.4" class="d">the pages that need it, or in the browser from a Client Component.</text>
+</g>
+<g class="l" style="animation-delay:2.65s">
+<text x="40.9" y="328" textLength="8.4" class="d">2</text>
+<text x="66.2" y="328" textLength="295.1" class="b">[slug] without generateStaticParams</text>
+<text x="378.1" y="328" textLength="252.9" style="fill:#82cfff">app/products/[slug]/page.jsx:1</text>
+</g>
+<g class="l" style="animation-delay:2.70s">
+<text x="66.2" y="349" textLength="50.6" style="fill:#ffd479">1 page</text>
+<text x="125.2" y="349" textLength="134.9">/products/[slug]</text>
+</g>
+<g class="l" style="animation-delay:2.75s">
+<text x="66.2" y="370" textLength="682.8" class="d">Export generateStaticParams. Even returning [] is enough: each page is then built</text>
+</g>
+<g class="l" style="animation-delay:2.80s">
+<text x="66.2" y="391" textLength="252.9" class="d">on its first visit and cached.</text>
+</g>
+<g class="l" style="animation-delay:2.85s">
+<text x="40.9" y="433" textLength="8.4" class="d">3</text>
+<text x="66.2" y="433" textLength="101.2" class="b">searchParams</text>
+<text x="184.2" y="433" textLength="193.9" style="fill:#82cfff">app/products/page.jsx:4</text>
+</g>
+<g class="l" style="animation-delay:2.90s">
+<text x="66.2" y="454" textLength="50.6" style="fill:#ffd479">1 page</text>
+<text x="125.2" y="454" textLength="75.9">/products</text>
+</g>
+<g class="l" style="animation-delay:2.95s">
+<text x="66.2" y="475" textLength="657.5" class="d">Read the query in a Client Component with useSearchParams() inside &lt;Suspense&gt;,</text>
+</g>
+<g class="l" style="animation-delay:3.00s">
+<text x="66.2" y="496" textLength="320.3" class="d">and the page around it becomes static.</text>
+</g>
+<g class="l" style="animation-delay:3.05s">
+<text x="40.9" y="538" textLength="362.5" class="d">Follow one page step by step: why-dynamic /</text>
+</g>
+</svg>

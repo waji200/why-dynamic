@@ -1,0 +1,7 @@
+{
+  "name": "acme-shop",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "next build" },
+  "dependencies": { "next": "^16.5.0", "react": "^19.2.0", "react-dom": "^19.2.0" }
+}
